@@ -231,11 +231,6 @@ Vite/React TypeScript application with a Dockerized API and frontend. An explora
 
 Solutions to the 2025 Advent of Code, primarily in Python with a web visualization for select days.
 
-#### `2026-advent-of-code/`
-<sub><kbd>Python</kbd></sub>
-
-Solutions to the 2026 Advent of Code in Python, tracked day by day.
-
 </td>
 </tr>
 <tr>
@@ -382,7 +377,6 @@ GCU_SWE_2023-2025/
     ├── Porfolio/
     ├── iron_palace-/
     ├── 2025-advent-of-code/
-    ├── 2026-advent-of-code/
     └── agent-quality-system/
 ```
 
